@@ -1,1 +1,1 @@
-# datarized-lab
+# datarized-static
